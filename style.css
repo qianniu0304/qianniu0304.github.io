@@ -272,9 +272,9 @@ p:last-child { margin-bottom: 0; }
     #000 calc(100% - 2.4rem), transparent 100%);
 }
 .pubs-scroll:focus-visible { outline-offset: 1px; }
-/* A subheading below the list keeps the normal h3.sub gap, which the
-   first-of-type rule would otherwise remove. */
-.pubs-scroll + h3.sub { margin-top: 2rem; }
+/* The subheading below the list is set off by a rule with the normal h3.sub
+   gap on each side, in the same colour as the section rules. */
+.pubs-scroll + h3.sub { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
 
 .pubs { margin: 0; padding-left: 1.6rem; display: grid; gap: .95rem; }
 .pubs-scroll > .pubs { padding-top: 1.3rem; padding-bottom: 2.4rem; padding-right: .4rem; }
